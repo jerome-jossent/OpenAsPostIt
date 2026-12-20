@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>OpenAsPostIt</AssemblyName>
+    <RootNamespace>OpenAsPostIt</RootNamespace>
+    <ApplicationIcon>OpenAsPostIt.ico</ApplicationIcon>
+    <SupportedOSPlatformVersion>7.0</SupportedOSPlatformVersion>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+
+    <!-- Publication : un seul .exe (nécessite le runtime .NET installé) -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- L'icône est aussi embarquée pour être réutilisée par le programme -->
+    <EmbeddedResource Include="OpenAsPostIt.ico" LogicalName="OpenAsPostIt.ico" />
+  </ItemGroup>
+
+</Project>
