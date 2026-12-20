@@ -81,7 +81,7 @@ internal sealed class PostItForm : Form
         AutoScaleMode = AutoScaleMode.None;
         FormBorderStyle = FormBorderStyle.None;
         StartPosition = FormStartPosition.Manual;
-        ShowInTaskbar = true;
+        ShowInTaskbar = false;
         TopMost = true;
         KeyPreview = true;
         Text = $"Post-it – {Path.GetFileName(path)}";
